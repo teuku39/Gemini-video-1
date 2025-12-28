@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Gemini Video Autopilot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎬 Gemini Video Autopilot</h2>
+
+<textarea id="prompt" placeholder="Masukkan ide video..."></textarea>
+<button onclick="generate()">AUTO GENERATE</button>
+
+<pre id="output"></pre>
+
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
